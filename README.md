@@ -1,6 +1,8 @@
 ### Hello! I'm Nanami!👋
 
-I'm a Staff Software Engineer specializing in Core Services + Platforming Infrastructure. 
+I'm a Staff Software Engineer specializing in Core Services + Platforming Infrastructure.
+
+I dabble in High Performance Computing and Legacy Systems. 
 
 I like building things in my free time.
 

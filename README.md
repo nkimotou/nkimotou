@@ -1,6 +1,6 @@
 ### Hello! I'm Nanami!👋
 
-Hello! I'm Nanami! 👋 I'm a Staff Software Engineer specializing in Platforming and Internal Infrastructure.
+I'm a Staff Software Engineer specializing in Platforming and Internal Infrastructure.
 
 I dabble in High Performance Computing, Kernal, and Legacy Systems. 
 

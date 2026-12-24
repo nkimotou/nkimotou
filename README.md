@@ -2,7 +2,7 @@
 
 I'm a Staff Software Engineer specializing in Platforming and Internal Infrastructure.
 
-I dabble in High Performance Computing, Kernal, and Legacy Systems. 
+I dabble in High Performance Computing, Kernel, and Legacy Systems. 
 
 I like building things in my free time.
 
